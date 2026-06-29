@@ -1,0 +1,195 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ───────────────────────────────────────────────────────────
+   "Brutalist Editorial" — warm-neutral dark + acid lime
+   ─────────────────────────────────────────────────────────── */
+:root {
+  --color-bg: #0b0b0c;
+  --color-surface: #131210;
+  --color-surface-2: #1a1916;
+  --color-border: #2a2925;
+  --color-border-hover: #4a473e;
+  --color-text: #f4f1e8;
+  --color-muted: #8c8b82;
+  --color-accent: #c2f73f; /* acid lime */
+  --color-accent-2: #d6ff6e; /* lighter lime — hover */
+  --color-ink: #0b0b0c; /* text on lime */
+  --color-highlight: #c2f73f;
+
+  --grid-line: rgba(244, 241, 232, 0.06);
+  --container-max: 1320px;
+
+  /* Vertical rhythm — 88px mobile, 128px desktop. */
+  --section-py: 88px;
+
+  color-scheme: dark;
+}
+
+@media (min-width: 768px) {
+  :root {
+    --section-py: 128px;
+  }
+}
+
+/* ───────────────────────────────────────────────────────────
+   Base
+   ─────────────────────────────────────────────────────────── */
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    font-size: 1rem;
+    line-height: 1.65;
+  }
+
+  /* Headlines — Anton. Condensed, heavy, UPPERCASE poster type. */
+  h1, h2, h3, h4 {
+    font-family: var(--font-display), "Arial Narrow", system-ui, sans-serif;
+    font-weight: 400;
+    text-transform: uppercase;
+    letter-spacing: 0.005em;
+    line-height: 0.92;
+  }
+
+  /* High-contrast lime focus ring. */
+  :focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
+  }
+
+  ::selection {
+    background: var(--color-accent);
+    color: var(--color-ink);
+  }
+}
+
+/* ───────────────────────────────────────────────────────────
+   Components / utilities
+   ─────────────────────────────────────────────────────────── */
+@layer components {
+  /* Skip-to-content link — visible on focus. */
+  .skip-link {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 100;
+    transform: translateY(-120%);
+    margin: 0.5rem;
+    padding: 0.625rem 1rem;
+    background: var(--color-accent);
+    color: var(--color-ink);
+    font-size: 0.875rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    transition: transform 150ms ease-out;
+  }
+  .skip-link:focus {
+    transform: translateY(0);
+  }
+
+  .section-py {
+    padding-top: var(--section-py);
+    padding-bottom: var(--section-py);
+  }
+
+  /* Eyebrow / section label — monospace, uppercase, wide tracking. */
+  .label {
+    font-family: var(--font-mono), ui-monospace, monospace;
+    font-size: 0.75rem;
+    font-weight: 500;
+    line-height: 1;
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    color: var(--color-muted);
+  }
+
+  /* Faint vertical grid lines — used behind the hero. */
+  .grid-lines {
+    background-image: linear-gradient(
+      90deg,
+      var(--grid-line) 1px,
+      transparent 1px
+    );
+    background-size: 25% 100%;
+  }
+
+  /* Body-copy links — lime underline. */
+  .prose-link {
+    color: var(--color-accent);
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+    transition: color 150ms ease-out;
+  }
+  .prose-link:hover {
+    color: var(--color-accent-2);
+  }
+
+  /* Marquee — continuous scroll (the brutalist signature strip). */
+  .marquee {
+    overflow: hidden;
+    white-space: nowrap;
+  }
+  .marquee__track {
+    display: inline-flex;
+    align-items: center;
+    animation: marquee 28s linear infinite;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  .text-pretty {
+    text-wrap: pretty;
+  }
+  .measure {
+    max-width: 60ch;
+  }
+  /* Neo-brutalist hard offset shadow (lime), no blur. */
+  .shadow-hard {
+    box-shadow: 6px 6px 0 0 var(--color-accent);
+  }
+}
+
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* ───────────────────────────────────────────────────────────
+   Reduced motion
+   ─────────────────────────────────────────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

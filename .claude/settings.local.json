@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm --version)",
+      "Bash(npm install *)",
+      "Bash(curl -sL \"https://api.fontshare.com/v2/css?f%5B%5D=cabinet-grotesk@800,700,500\" -A \"Mozilla/5.0\")",
+      "Bash(echo \"----EXIT:$?----\")",
+      "Bash(curl -sL \"https://api.fontshare.com/v2/css?f%5B%5D=cabinet-grotesk@800,700,500\" -A \"Mozilla/5.0\" -o /tmp/cg.css)",
+      "Bash(python -)",
+      "Bash(curl -sL \"https://api.fontshare.com/v2/css?f%5B%5D=cabinet-grotesk@800,700,500\" -A \"Mozilla/5.0\" -o cg.css)",
+      "Bash(grep -oE \"font-weight: [0-9]+|https://[^']*\\\\.woff2|//cdn[^']*\\\\.woff2\" cg.css)",
+      "Bash(npm run *)",
+      "Bash(echo \"BUILD_EXIT:$?\")"
+    ]
+  }
+}

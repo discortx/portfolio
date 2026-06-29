@@ -1,0 +1,196 @@
+
+> zeeshan-portfolio@1.0.0 dev
+> next dev
+
+  ▲ Next.js 14.2.5
+  - Local:        http://localhost:3000
+
+ ✓ Starting...
+ ✓ Ready in 7.1s
+ ○ Compiling / ...
+ ✓ Compiled / in 19s (1351 modules)
+ GET / 200 in 19790ms
+ GET / 200 in 186ms
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 1041ms (1326 modules)
+ GET / 404 in 1348ms
+ GET /_next/static/css/app/layout.css?v=1782724685608 404 in 86ms
+ GET /_next/static/chunks/app-pages-internals.js 404 in 154ms
+ GET /_next/static/chunks/main-app.js?v=1782724685608 404 in 161ms
+ GET /_next/static/chunks/app/not-found.js 404 in 154ms
+ GET / 200 in 226ms
+ GET /_next/static/css/app/layout.css?v=1782724698313 404 in 172ms
+ GET /_next/static/chunks/main-app.js?v=1782724698313 404 in 196ms
+ GET /_next/static/chunks/app-pages-internals.js 404 in 197ms
+ GET /_next/static/chunks/app/page.js 404 in 197ms
+ GET /_next/static/chunks/app/not-found.js 404 in 196ms
+ ○ Compiling /work ...
+ ✓ Compiled /work in 814ms (1317 modules)
+ GET /work 200 in 1136ms
+ GET /_next/static/css/app/layout.css?v=1782724700519 404 in 173ms
+ GET /_next/static/chunks/main-app.js?v=1782724700519 404 in 179ms
+ GET /_next/static/chunks/app-pages-internals.js 404 in 179ms
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, lstat 'E:\portfolio\.next\server\vendor-chunks\motion-utils.js'
+<w> [webpack.cache.PackFileCacheStrategy/webpack.FileSystemInfo] Resolving './vendor-chunks/motion-utils' in E:\portfolio\.next\server for build dependencies doesn't lead to expected result 'E:\portfolio\.next\server\vendor-chunks\motion-utils.js', but to 'Error: Can't resolve './vendor-chunks/motion-utils' in 'E:\portfolio\.next\server'' instead. Resolving dependencies are ignored for this path.
+<w>  at resolve commonjs file ./vendor-chunks/motion-utils (expected E:\portfolio\.next\server\vendor-chunks\motion-utils.js)
+<w>  at file dependencies E:\portfolio\.next\server\webpack-runtime.js
+<w>  at file E:\portfolio\.next\server\webpack-runtime.js
+<w>  at file dependencies E:\portfolio\.next\server\app\_not-found\page.js
+<w>  at file E:\portfolio\.next\server\app\_not-found\page.js
+<w>  at file dependencies E:\portfolio\node_modules\next\dist\server\require.js
+<w>  at file E:\portfolio\node_modules\next\dist\server\require.js
+<w>  at file dependencies E:\portfolio\node_modules\next\dist\server\load-components.js
+<w>  at file E:\portfolio\node_modules\next\dist\server\load-components.js
+<w>  at file dependencies E:\portfolio\node_modules\next\dist\build\utils.js
+<w>  at file E:\portfolio\node_modules\next\dist\build\utils.js
+<w>  at file dependencies E:\portfolio\node_modules\next\dist\build\webpack\loaders\next-app-loader.js
+<w>  at file E:\portfolio\node_modules\next\dist\build\webpack\loaders\next-app-loader.js
+<w>  at file dependencies E:\portfolio\node_modules\next\dist\compiled\loader-runner\LoaderRunner.js
+<w>  at file E:\portfolio\node_modules\next\dist\compiled\loader-runner\LoaderRunner.js
+<w>  at file dependencies E:\portfolio\node_modules\next\dist\compiled\webpack\bundle5.js
+<w>  at file E:\portfolio\node_modules\next\dist\compiled\webpack\bundle5.js
+<w>  at file dependencies E:\portfolio\node_modules\next\dist\compiled\webpack\webpack.js
+<w>  at file E:\portfolio\node_modules\next\dist\compiled\webpack\webpack.js
+<w>  at file dependencies E:\portfolio\node_modules\next\dist\build\webpack\plugins\define-env-plugin.js
+<w>  at file E:\portfolio\node_modules\next\dist\build\webpack\plugins\define-env-plugin.js
+<w>  at file dependencies E:\portfolio\node_modules\next\dist\build\swc\index.js
+<w>  at file E:\portfolio\node_modules\next\dist\build\swc\index.js
+<w>  at file dependencies E:\portfolio\node_modules\next\dist\build\analysis\parse-module.js
+<w>  at file E:\portfolio\node_modules\next\dist\build\analysis\parse-module.js
+<w>  at file dependencies E:\portfolio\node_modules\next\dist\build\analysis\get-page-static-info.js
+<w>  at file E:\portfolio\node_modules\next\dist\build\analysis\get-page-static-info.js
+<w>  at file dependencies E:\portfolio\node_modules\next\dist\build\webpack\loaders\next-flight-client-module-loader.js
+<w>  at file E:\portfolio\node_modules\next\dist\build\webpack\loaders\next-flight-client-module-loader.js
+<w>  at resolve commonjs E:\portfolio\node_modules\next\dist\build\webpack\loaders\next-flight-client-module-loader.js
+<w> [webpack.cache.PackFileCacheStrategy/webpack.FileSystemInfo] Resolving './vendor-chunks/motion-dom' in E:\portfolio\.next\server for build dependencies doesn't lead to expected result 'E:\portfolio\.next\server\vendor-chunks\motion-dom.js', but to 'Error: Can't resolve './vendor-chunks/motion-dom' in 'E:\portfolio\.next\server'' instead. Resolving dependencies are ignored for this path.
+<w>  at resolve commonjs file ./vendor-chunks/motion-dom (expected E:\portfolio\.next\server\vendor-chunks\motion-dom.js)
+<w>  at file dependencies E:\portfolio\.next\server\webpack-runtime.js
+<w>  at file E:\portfolio\.next\server\webpack-runtime.js
+<w>  at file dependencies E:\portfolio\.next\server\app\_not-found\page.js
+<w>  at file E:\portfolio\.next\server\app\_not-found\page.js
+<w>  at file dependencies E:\portfolio\node_modules\next\dist\server\require.js
+<w>  at file E:\portfolio\node_modules\next\dist\server\require.js
+<w>  at file dependencies E:\portfolio\node_modules\next\dist\server\load-components.js
+<w>  at file E:\portfolio\node_modules\next\dist\server\load-components.js
+<w>  at file dependencies E:\portfolio\node_modules\next\dist\build\utils.js
+<w>  at file E:\portfolio\node_modules\next\dist\build\utils.js
+<w>  at file dependencies E:\portfolio\node_modules\next\dist\build\webpack\loaders\next-app-loader.js
+<w>  at file E:\portfolio\node_modules\next\dist\build\webpack\loaders\next-app-loader.js
+<w>  at file dependencies E:\portfolio\node_modules\next\dist\compiled\loader-runner\LoaderRunner.js
+<w>  at file E:\portfolio\node_modules\next\dist\compiled\loader-runner\LoaderRunner.js
+<w>  at file dependencies E:\portfolio\node_modules\next\dist\compiled\webpack\bundle5.js
+<w>  at file E:\portfolio\node_modules\next\dist\compiled\webpack\bundle5.js
+<w>  at file dependencies E:\portfolio\node_modules\next\dist\compiled\webpack\webpack.js
+<w>  at file E:\portfolio\node_modules\next\dist\compiled\webpack\webpack.js
+<w>  at file dependencies E:\portfolio\node_modules\next\dist\build\webpack\plugins\define-env-plugin.js
+<w>  at file E:\portfolio\node_modules\next\dist\build\webpack\plugins\define-env-plugin.js
+<w>  at file dependencies E:\portfolio\node_modules\next\dist\build\swc\index.js
+<w>  at file E:\portfolio\node_modules\next\dist\build\swc\index.js
+<w>  at file dependencies E:\portfolio\node_modules\next\dist\build\analysis\parse-module.js
+<w>  at file E:\portfolio\node_modules\next\dist\build\analysis\parse-module.js
+<w>  at file dependencies E:\portfolio\node_modules\next\dist\build\analysis\get-page-static-info.js
+<w>  at file E:\portfolio\node_modules\next\dist\build\analysis\get-page-static-info.js
+<w>  at file dependencies E:\portfolio\node_modules\next\dist\build\webpack\loaders\next-flight-client-module-loader.js
+<w>  at file E:\portfolio\node_modules\next\dist\build\webpack\loaders\next-flight-client-module-loader.js
+<w>  at resolve commonjs E:\portfolio\node_modules\next\dist\build\webpack\loaders\next-flight-client-module-loader.js
+<w> [webpack.cache.PackFileCacheStrategy/webpack.FileSystemInfo] Resolving './vendor-chunks/framer-motion' in E:\portfolio\.next\server for build dependencies doesn't lead to expected result 'E:\portfolio\.next\server\vendor-chunks\framer-motion.js', but to 'Error: Can't resolve './vendor-chunks/framer-motion' in 'E:\portfolio\.next\server'' instead. Resolving dependencies are ignored for this path.
+<w>  at resolve commonjs file ./vendor-chunks/framer-motion (expected E:\portfolio\.next\server\vendor-chunks\framer-motion.js)
+<w>  at file dependencies E:\portfolio\.next\server\webpack-runtime.js
+<w>  at file E:\portfolio\.next\server\webpack-runtime.js
+<w>  at file dependencies E:\portfolio\.next\server\app\_not-found\page.js
+<w>  at file E:\portfolio\.next\server\app\_not-found\page.js
+<w>  at file dependencies E:\portfolio\node_modules\next\dist\server\require.js
+<w>  at file E:\portfolio\node_modules\next\dist\server\require.js
+<w>  at file dependencies E:\portfolio\node_modules\next\dist\server\load-components.js
+<w>  at file E:\portfolio\node_modules\next\dist\server\load-components.js
+<w>  at file dependencies E:\portfolio\node_modules\next\dist\build\utils.js
+<w>  at file E:\portfolio\node_modules\next\dist\build\utils.js
+<w>  at file dependencies E:\portfolio\node_modules\next\dist\build\webpack\loaders\next-app-loader.js
+<w>  at file E:\portfolio\node_modules\next\dist\build\webpack\loaders\next-app-loader.js
+<w>  at file dependencies E:\portfolio\node_modules\next\dist\compiled\loader-runner\LoaderRunner.js
+<w>  at file E:\portfolio\node_modules\next\dist\compiled\loader-runner\LoaderRunner.js
+<w>  at file dependencies E:\portfolio\node_modules\next\dist\compiled\webpack\bundle5.js
+<w>  at file E:\portfolio\node_modules\next\dist\compiled\webpack\bundle5.js
+<w>  at file dependencies E:\portfolio\node_modules\next\dist\compiled\webpack\webpack.js
+<w>  at file E:\portfolio\node_modules\next\dist\compiled\webpack\webpack.js
+<w>  at file dependencies E:\portfolio\node_modules\next\dist\build\webpack\plugins\define-env-plugin.js
+<w>  at file E:\portfolio\node_modules\next\dist\build\webpack\plugins\define-env-plugin.js
+<w>  at file dependencies E:\portfolio\node_modules\next\dist\build\swc\index.js
+<w>  at file E:\portfolio\node_modules\next\dist\build\swc\index.js
+<w>  at file dependencies E:\portfolio\node_modules\next\dist\build\analysis\parse-module.js
+<w>  at file E:\portfolio\node_modules\next\dist\build\analysis\parse-module.js
+<w>  at file dependencies E:\portfolio\node_modules\next\dist\build\analysis\get-page-static-info.js
+<w>  at file E:\portfolio\node_modules\next\dist\build\analysis\get-page-static-info.js
+<w>  at file dependencies E:\portfolio\node_modules\next\dist\build\webpack\loaders\next-flight-client-module-loader.js
+<w>  at file E:\portfolio\node_modules\next\dist\build\webpack\loaders\next-flight-client-module-loader.js
+<w>  at resolve commonjs E:\portfolio\node_modules\next\dist\build\webpack\loaders\next-flight-client-module-loader.js
+<w> [webpack.cache.PackFileCacheStrategy/webpack.FileSystemInfo] Resolving './vendor-chunks/@swc' in E:\portfolio\.next\server for build dependencies doesn't lead to expected result 'E:\portfolio\.next\server\vendor-chunks\@swc.js', but to 'Error: Can't resolve './vendor-chunks/@swc' in 'E:\portfolio\.next\server'' instead. Resolving dependencies are ignored for this path.
+<w>  at resolve commonjs file ./vendor-chunks/@swc (expected E:\portfolio\.next\server\vendor-chunks\@swc.js)
+<w>  at file dependencies E:\portfolio\.next\server\webpack-runtime.js
+<w>  at file E:\portfolio\.next\server\webpack-runtime.js
+<w>  at file dependencies E:\portfolio\.next\server\app\_not-found\page.js
+<w>  at file E:\portfolio\.next\server\app\_not-found\page.js
+<w>  at file dependencies E:\portfolio\node_modules\next\dist\server\require.js
+<w>  at file E:\portfolio\node_modules\next\dist\server\require.js
+<w>  at file dependencies E:\portfolio\node_modules\next\dist\server\load-components.js
+<w>  at file E:\portfolio\node_modules\next\dist\server\load-components.js
+<w>  at file dependencies E:\portfolio\node_modules\next\dist\build\utils.js
+<w>  at file E:\portfolio\node_modules\next\dist\build\utils.js
+<w>  at file dependencies E:\portfolio\node_modules\next\dist\build\webpack\loaders\next-app-loader.js
+<w>  at file E:\portfolio\node_modules\next\dist\build\webpack\loaders\next-app-loader.js
+<w>  at file dependencies E:\portfolio\node_modules\next\dist\compiled\loader-runner\LoaderRunner.js
+<w>  at file E:\portfolio\node_modules\next\dist\compiled\loader-runner\LoaderRunner.js
+<w>  at file dependencies E:\portfolio\node_modules\next\dist\compiled\webpack\bundle5.js
+<w>  at file E:\portfolio\node_modules\next\dist\compiled\webpack\bundle5.js
+<w>  at file dependencies E:\portfolio\node_modules\next\dist\compiled\webpack\webpack.js
+<w>  at file E:\portfolio\node_modules\next\dist\compiled\webpack\webpack.js
+<w>  at file dependencies E:\portfolio\node_modules\next\dist\build\webpack\plugins\define-env-plugin.js
+<w>  at file E:\portfolio\node_modules\next\dist\build\webpack\plugins\define-env-plugin.js
+<w>  at file dependencies E:\portfolio\node_modules\next\dist\build\swc\index.js
+<w>  at file E:\portfolio\node_modules\next\dist\build\swc\index.js
+<w>  at file dependencies E:\portfolio\node_modules\next\dist\build\analysis\parse-module.js
+<w>  at file E:\portfolio\node_modules\next\dist\build\analysis\parse-module.js
+<w>  at file dependencies E:\portfolio\node_modules\next\dist\build\analysis\get-page-static-info.js
+<w>  at file E:\portfolio\node_modules\next\dist\build\analysis\get-page-static-info.js
+<w>  at file dependencies E:\portfolio\node_modules\next\dist\build\webpack\loaders\next-flight-client-module-loader.js
+<w>  at file E:\portfolio\node_modules\next\dist\build\webpack\loaders\next-flight-client-module-loader.js
+<w>  at resolve commonjs E:\portfolio\node_modules\next\dist\build\webpack\loaders\next-flight-client-module-loader.js
+<w> [webpack.cache.PackFileCacheStrategy/webpack.FileSystemInfo] Resolving './vendor-chunks/next' in E:\portfolio\.next\server for build dependencies doesn't lead to expected result 'E:\portfolio\.next\server\vendor-chunks\next.js', but to 'Error: Can't resolve './vendor-chunks/next' in 'E:\portfolio\.next\server'' instead. Resolving dependencies are ignored for this path.
+<w>  at resolve commonjs file ./vendor-chunks/next (expected E:\portfolio\.next\server\vendor-chunks\next.js)
+<w>  at file dependencies E:\portfolio\.next\server\webpack-runtime.js
+<w>  at file E:\portfolio\.next\server\webpack-runtime.js
+<w>  at file dependencies E:\portfolio\.next\server\app\_not-found\page.js
+<w>  at file E:\portfolio\.next\server\app\_not-found\page.js
+<w>  at file dependencies E:\portfolio\node_modules\next\dist\server\require.js
+<w>  at file E:\portfolio\node_modules\next\dist\server\require.js
+<w>  at file dependencies E:\portfolio\node_modules\next\dist\server\load-components.js
+<w>  at file E:\portfolio\node_modules\next\dist\server\load-components.js
+<w>  at file dependencies E:\portfolio\node_modules\next\dist\build\utils.js
+<w>  at file E:\portfolio\node_modules\next\dist\build\utils.js
+<w>  at file dependencies E:\portfolio\node_modules\next\dist\build\webpack\loaders\next-app-loader.js
+<w>  at file E:\portfolio\node_modules\next\dist\build\webpack\loaders\next-app-loader.js
+<w>  at file dependencies E:\portfolio\node_modules\next\dist\compiled\loader-runner\LoaderRunner.js
+<w>  at file E:\portfolio\node_modules\next\dist\compiled\loader-runner\LoaderRunner.js
+<w>  at file dependencies E:\portfolio\node_modules\next\dist\compiled\webpack\bundle5.js
+<w>  at file E:\portfolio\node_modules\next\dist\compiled\webpack\bundle5.js
+<w>  at file dependencies E:\portfolio\node_modules\next\dist\compiled\webpack\webpack.js
+<w>  at file E:\portfolio\node_modules\next\dist\compiled\webpack\webpack.js
+<w>  at file dependencies E:\portfolio\node_modules\next\dist\build\webpack\plugins\define-env-plugin.js
+<w>  at file E:\portfolio\node_modules\next\dist\build\webpack\plugins\define-env-plugin.js
+<w>  at file dependencies E:\portfolio\node_modules\next\dist\build\swc\index.js
+<w>  at file E:\portfolio\node_modules\next\dist\build\swc\index.js
+<w>  at file dependencies E:\portfolio\node_modules\next\dist\build\analysis\parse-module.js
+<w>  at file E:\portfolio\node_modules\next\dist\build\analysis\parse-module.js
+<w>  at file dependencies E:\portfolio\node_modules\next\dist\build\analysis\get-page-static-info.js
+<w>  at file E:\portfolio\node_modules\next\dist\build\analysis\get-page-static-info.js
+<w>  at file dependencies E:\portfolio\node_modules\next\dist\build\webpack\loaders\next-flight-client-module-loader.js
+<w>  at file E:\portfolio\node_modules\next\dist\build\webpack\loaders\next-flight-client-module-loader.js
+<w>  at resolve commonjs E:\portfolio\node_modules\next\dist\build\webpack\loaders\next-flight-client-module-loader.js
+ GET /_next/static/css/app/layout.css 404 in 40ms
+ GET /_next/static/css/app/layout.css 404 in 62ms
+ GET /_next/static/css/app/layout.css 404 in 65ms
+ GET /_next/static/css/app/layout.css 404 in 46ms
+ GET /_next/static/css/app/layout.css 404 in 67ms
+ GET /_next/static/css/app/layout.css 404 in 38ms
+ GET /_next/static/css/app/layout.css 404 in 33ms
+ GET /_next/static/css/app/layout.css 404 in 58ms

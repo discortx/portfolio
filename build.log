@@ -1,0 +1,45 @@
+
+> zeeshan-portfolio@1.0.0 build
+> next build
+
+  ▲ Next.js 14.2.5
+
+   Creating an optimized production build ...
+ ✓ Compiled successfully
+   Linting and checking validity of types ...
+   Collecting page data ...
+ ⚠ Using edge runtime on a page currently disables static generation for that page
+   Generating static pages (0/15) ...
+   Generating static pages (3/15) 
+   Generating static pages (7/15) 
+   Generating static pages (11/15) 
+ ✓ Generating static pages (15/15)
+   Finalizing page optimization ...
+   Collecting build traces ...
+
+Route (app)                              Size     First Load JS
+┌ ○ /                                    3.4 kB          138 kB
+├ ○ /_not-found                          137 B          87.3 kB
+├ ○ /about                               186 B          99.1 kB
+├ ƒ /api/contact                         0 B                0 B
+├ ○ /contact                             3.76 kB        97.7 kB
+├ ƒ /opengraph-image                     0 B                0 B
+├ ○ /robots.txt                          0 B                0 B
+├ ○ /services                            176 B          94.1 kB
+├ ○ /sitemap.xml                         0 B                0 B
+├ ○ /work                                426 B           135 kB
+└ ● /work/[slug]                         186 B          99.1 kB
+    ├ /work/pixelforge
+    ├ /work/soralink
+    ├ /work/daijoubu
+    └ /work/ipfs-file-storage
++ First Load JS shared by all            87.1 kB
+  ├ chunks/23-c3fafa2ddc0f30eb.js        31.5 kB
+  ├ chunks/fd9d1056-4a917af64af6b262.js  53.6 kB
+  └ other shared chunks (total)          1.95 kB
+
+
+○  (Static)   prerendered as static content
+●  (SSG)      prerendered as static HTML (uses getStaticProps)
+ƒ  (Dynamic)  server-rendered on demand
+
